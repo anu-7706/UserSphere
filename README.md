@@ -1,58 +1,104 @@
-# UserSphere – User Management System
+UserSphere – User Management System
 
-A responsive user-management dashboard built with Node.js, Express, MongoDB, Mongoose and vanilla JavaScript.
+A modern and responsive full-stack User Management System built to manage users, profiles, and workspace activities.
 
-## Features
-- Register and sign in with JWT authentication
-- Password hashing with bcrypt
-- Admin and member roles
-- Admin-only user directory and CRUD operations
-- Search and pagination
-- Update your own profile
-- Active/inactive account status
-- Responsive dashboard layout
-- Basic security middleware and login rate limiting
+About the Project
 
-## Requirements
-- Node.js 18 or later
-- MongoDB Community Server running locally, or a MongoDB Atlas connection
+UserSphere is a web-based application that provides a simple and organized platform for user management. It includes secure authentication, role-based access, and an interactive dashboard.
 
-## Setup (Windows / VS Code)
-1. Extract this project folder.
-2. Open the `UserSphere` folder in VS Code.
-3. In the VS Code terminal run:
-   ```bash
-   npm install
-   ```
-4. Copy `.env.example` and rename the copy to `.env`.
-5. Open `.env` and set a long random `JWT_SECRET`. For local MongoDB, keep:
-   `MONGODB_URI=mongodb://127.0.0.1:27017/usersphere`
-6. Create the first admin:
-   ```bash
-   npm run seed:admin
-   ```
-7. Start the server:
-   ```bash
-   npm run dev
-   ```
-8. Open `http://localhost:5000`.
+Features
 
-Default admin credentials from `.env.example`:
-- Email: `admin@usersphere.com`
-- Password: `Admin@12345`
+- User Registration and Login
+- Secure Authentication using JWT
+- Admin and Member Roles
+- User Management (Create, Read, Update, Delete)
+- User Profile Management
+- Search and Pagination
+- User Status Management
+- Responsive Dashboard
+- Mobile-Friendly Interface
 
-Change the admin password and JWT secret before using this outside a local demo.
+Tech Stack
 
-## API overview
-- `POST /api/auth/register` – create member account
-- `POST /api/auth/login` – sign in
-- `GET /api/users/me` – current profile (JWT)
-- `PATCH /api/users/me` – update own name (JWT)
-- `GET /api/users?page=1&limit=8&search=` – list users (admin)
-- `POST /api/users` – create user (admin)
-- `PATCH /api/users/:id` – update user role/status/name (admin)
-- `DELETE /api/users/:id` – delete user (admin)
-- `GET /api/health` – health check
+Frontend
 
-## Notes
-The first admin is created with the seed script. Public registration always creates a member account.
+- HTML5
+- CSS3
+- JavaScript
+
+Backend
+
+- Node.js
+- Express.js
+
+Database
+
+- MongoDB
+- Mongoose
+
+Authentication
+
+- JSON Web Token (JWT)
+- bcrypt
+
+Project Structure
+
+UserSphere/
+├── public/
+│   ├── index.html
+│   ├── style.css
+│   └── app.js
+├── src/
+│   ├── middleware/
+│   ├── models/
+│   └── routes/
+├── scripts/
+├── server.js
+├── package.json
+└── README.md
+
+Installation and Setup
+
+1. Clone the repository:
+
+git clone https://github.com/anu-7706/UserSphere.git
+
+2. Open the project folder:
+
+cd UserSphere
+
+3. Install dependencies:
+
+npm install
+
+4. Create a ".env" file in the root folder and configure:
+
+PORT=5000
+MONGODB_URI=your_mongodb_connection_string
+JWT_SECRET=your_secret_key
+JWT_EXPIRES_IN=1d
+ADMIN_NAME=UserSphere Admin
+ADMIN_EMAIL=your_admin_email
+ADMIN_PASSWORD=your_secure_password
+
+5. Create the admin account:
+
+npm run seed:admin
+
+6. Start the development server:
+
+npm run dev
+
+7. Open in your browser:
+
+http://localhost:5000
+
+Future Improvements
+
+- Cloud Database Integration
+- Deployment and Hosting
+- Enhanced Dashboard Analytics
+
+Author
+
+Developed as a Full Stack Web Development Project.
