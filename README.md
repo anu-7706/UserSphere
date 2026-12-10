@@ -1,4 +1,4 @@
-UserSphere – User Management System
+# **UserSphere** – User Management System
 
 A modern and responsive full-stack User Management System built to manage users, profiles, and workspace activities.
 
