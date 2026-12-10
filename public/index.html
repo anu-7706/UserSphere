@@ -1,0 +1,527 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7f6ff">
+
+  <title>UserSphere | People, organized</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+
+<div class="shell">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+
+    <a class="brand" href="#">
+      <span class="brand-mark">U</span>
+      <span>
+        UserSphere
+        <small>PEOPLE, ORGANIZED</small>
+      </span>
+    </a>
+
+    <div class="side-label">WORKSPACE</div>
+
+    <nav class="sidebar-nav">
+      <button class="nav-item active" id="navDashboard" type="button">
+        <span class="nav-icon">▦</span>
+        <span>Overview</span>
+      </button>
+
+      <button class="nav-item" id="navUsers" type="button">
+        <span class="nav-icon">♙</span>
+        <span>People</span>
+      </button>
+    </nav>
+
+    <div class="side-note">
+      <span class="spark">✦</span>
+      <b>A little more organized.</b>
+      <p>
+        Manage your people, keep details tidy,
+        and make every interaction count.
+      </p>
+    </div>
+
+    <div class="sidebar-bottom">
+      USER MANAGEMENT · v1.0
+    </div>
+
+  </aside>
+
+
+  <!-- MAIN CONTENT -->
+  <main class="main">
+
+    <!-- TOP HEADER -->
+    <header class="topbar">
+
+      <div>
+        <div class="eyebrow">YOUR WORKSPACE</div>
+        <h1 id="pageTitle">Good things start with people.</h1>
+        <p class="sub" id="pageSubtitle">
+          A clear view of your team, all in one place.
+        </p>
+      </div>
+
+      <div class="top-actions">
+        <span id="userBadge" class="user-badge">Guest</span>
+        <button class="btn ghost hidden" id="logoutBtn" type="button">
+          Sign out
+        </button>
+      </div>
+
+    </header>
+
+
+    <!-- AUTHENTICATION -->
+    <section id="authPanel" class="auth-card">
+
+      <div class="auth-copy">
+
+        <span class="eyebrow">WELCOME TO USERSPHERE</span>
+
+        <h2>
+          Your people,<br>
+          <em>in one place.</em>
+        </h2>
+
+        <p>
+          Sign in to manage your workspace or create
+          a member account to get started.
+        </p>
+
+        <div class="auth-art">
+          ✦
+          <span>Organized people. Better work.</span>
+        </div>
+
+      </div>
+
+
+      <div class="auth-form">
+
+        <div class="tabs">
+          <button class="tab active" data-tab="login" type="button">
+            Sign in
+          </button>
+
+          <button class="tab" data-tab="register" type="button">
+            Create account
+          </button>
+        </div>
+
+        <form id="authForm">
+
+          <label id="nameLabel" class="hidden">
+            Full name
+            <input
+              id="name"
+              autocomplete="name"
+              placeholder="Your name"
+            >
+          </label>
+
+          <label>
+            Email address
+            <input
+              id="email"
+              type="email"
+              required
+              autocomplete="email"
+              placeholder="you@example.com"
+            >
+          </label>
+
+          <label>
+            Password
+            <input
+              id="password"
+              type="password"
+              required
+              minlength="8"
+              autocomplete="current-password"
+              placeholder="At least 8 characters"
+            >
+          </label>
+
+          <button class="btn primary full" id="authSubmit" type="submit">
+            Sign in <span>→</span>
+          </button>
+
+          <p class="hint" id="authHint">
+            New here? Create a member account in seconds.
+          </p>
+
+        </form>
+
+      </div>
+
+    </section>
+
+
+    <!-- DASHBOARD -->
+    <section id="dashboard" class="hidden">
+
+
+      <!-- OVERVIEW PAGE -->
+      <section id="overviewView" class="page-view">
+
+        <div class="welcome-panel">
+
+          <div class="welcome-content">
+            <span class="eyebrow">YOUR WORKSPACE AT A GLANCE</span>
+
+            <h2>Welcome back, <span id="welcomeName">there</span>!</h2>
+
+            <p>
+              Here's what's happening in your workspace today.
+              Keep everything organized in one place.
+            </p>
+
+            <button
+              class="btn welcome-btn"
+              id="overviewPeopleBtn"
+              type="button"
+            >
+              Explore people <span>→</span>
+            </button>
+          </div>
+
+          <div class="welcome-decoration">
+            <span>✦</span>
+            <div class="decoration-circle"></div>
+          </div>
+
+        </div>
+
+
+        <!-- STATISTICS -->
+        <div class="stats">
+
+          <article class="stat-card">
+            <div class="stat-top">
+              <span>Total people</span>
+              <span class="stat-icon purple-icon">♙</span>
+            </div>
+            <strong id="totalCount">—</strong>
+            <small>In your workspace</small>
+          </article>
+
+          <article class="stat-card">
+            <div class="stat-top">
+              <span>Active members</span>
+              <span class="stat-icon green-icon">✓</span>
+            </div>
+            <strong id="activeCount">—</strong>
+            <small>Ready to collaborate</small>
+          </article>
+
+          <article class="stat-card">
+            <div class="stat-top">
+              <span>Admins</span>
+              <span class="stat-icon peach-icon">♛</span>
+            </div>
+            <strong id="adminCount">—</strong>
+            <small>Workspace managers</small>
+          </article>
+
+        </div>
+
+
+        <!-- OVERVIEW LOWER SECTION -->
+        <div class="overview-grid">
+
+          <article class="overview-card">
+
+            <div class="card-heading">
+              <div>
+                <div class="eyebrow">QUICK ACCESS</div>
+                <h3>Manage your workspace</h3>
+              </div>
+              <span class="heading-symbol">✦</span>
+            </div>
+
+            <button
+              class="quick-action"
+              id="quickPeopleBtn"
+              type="button"
+            >
+              <span class="quick-icon">♙</span>
+              <span>
+                <b>People directory</b>
+                <small>View and manage workspace members</small>
+              </span>
+              <span class="quick-arrow">→</span>
+            </button>
+
+            <button
+              class="quick-action"
+              id="quickProfileBtn"
+              type="button"
+            >
+              <span class="quick-icon profile-icon">◎</span>
+              <span>
+                <b>Your profile</b>
+                <small>Update your personal information</small>
+              </span>
+              <span class="quick-arrow">→</span>
+            </button>
+
+          </article>
+
+
+          <article class="overview-card workspace-card">
+
+            <div class="eyebrow">WORKSPACE NOTE</div>
+
+            <div class="workspace-symbol">✧</div>
+
+            <h3>Better together.</h3>
+
+            <p>
+              Great teams start with organized people.
+              Keep your workspace clear, connected
+              and easy to manage.
+            </p>
+
+            <span class="workspace-tag">
+              YOUR SPACE · YOUR PEOPLE
+            </span>
+
+          </article>
+
+        </div>
+
+      </section>
+
+
+      <!-- PEOPLE PAGE -->
+      <section id="peopleView" class="page-view hidden">
+
+        <div class="section-head">
+
+          <div>
+            <div class="eyebrow">DIRECTORY</div>
+
+            <h2>
+              People
+              <span class="count-pill" id="peopleCount">0</span>
+            </h2>
+
+            <p class="sub">
+              Find and manage the people in your workspace.
+            </p>
+          </div>
+
+          <button class="btn primary" id="addUserBtn" type="button">
+            ＋ Add person
+          </button>
+
+        </div>
+
+
+        <!-- SEARCH TOOLBAR -->
+        <div class="toolbar">
+
+          <div class="search-box">
+            <span>⌕</span>
+            <input
+              id="search"
+              placeholder="Search by name or email…"
+              type="search"
+            >
+          </div>
+
+          <button class="btn ghost" id="refreshBtn" type="button">
+            ↻ Refresh
+          </button>
+
+        </div>
+
+
+        <!-- PEOPLE TABLE -->
+        <div class="table-wrap">
+
+          <table>
+
+            <thead>
+              <tr>
+                <th>PERSON</th>
+                <th>ROLE</th>
+                <th>STATUS</th>
+                <th>JOINED</th>
+                <th>ACTIONS</th>
+              </tr>
+            </thead>
+
+            <tbody id="usersBody">
+              <tr>
+                <td colspan="5" class="empty">
+                  Sign in as an admin to view the directory.
+                </td>
+              </tr>
+            </tbody>
+
+          </table>
+
+        </div>
+
+
+        <!-- PAGINATION -->
+        <div class="pagination">
+
+          <span id="pageInfo">—</span>
+
+          <div>
+            <button class="btn ghost small" id="prevPage" type="button">
+              Previous
+            </button>
+
+            <button class="btn ghost small" id="nextPage" type="button">
+              Next
+            </button>
+          </div>
+
+        </div>
+
+
+        <!-- PROFILE -->
+        <div class="profile-card" id="profileSection">
+
+          <div>
+            <div class="eyebrow">YOUR PROFILE</div>
+            <h3>Make it yours.</h3>
+            <p class="sub">
+              Update the name shown in your workspace.
+            </p>
+          </div>
+
+          <form id="profileForm">
+
+            <input
+              id="profileName"
+              placeholder="Your display name"
+              required
+            >
+
+            <button class="btn secondary" type="submit">
+              Save profile
+            </button>
+
+          </form>
+
+        </div>
+
+      </section>
+
+    </section>
+
+
+    <!-- NOTIFICATION -->
+    <div id="toast" class="toast" role="status"></div>
+
+
+    <!-- FOOTER -->
+    <footer>
+      Made for thoughtful teams <span>✦</span>
+    </footer>
+
+  </main>
+
+</div>
+
+
+<!-- ADD / EDIT PERSON DIALOG -->
+<dialog id="userDialog">
+
+  <form id="userForm" method="dialog">
+
+    <div class="dialog-head">
+
+      <div>
+        <div class="eyebrow">WORKSPACE DIRECTORY</div>
+        <h2 id="dialogTitle">Add a person</h2>
+      </div>
+
+      <button class="close" value="cancel" aria-label="Close" type="button">
+        ×
+      </button>
+
+    </div>
+
+    <input type="hidden" id="editId">
+
+    <label>
+      Full name
+      <input id="newName" required placeholder="Person's name">
+    </label>
+
+    <label>
+      Email address
+      <input
+        id="newEmail"
+        type="email"
+        required
+        placeholder="name@example.com"
+      >
+    </label>
+
+    <label id="newPasswordLabel">
+      Temporary password
+      <input
+        id="newPassword"
+        type="password"
+        minlength="8"
+        placeholder="At least 8 characters"
+      >
+    </label>
+
+    <div class="form-row">
+
+      <label>
+        Role
+        <select id="newRole">
+          <option value="member">Member</option>
+          <option value="admin">Admin</option>
+        </select>
+      </label>
+
+      <label>
+        Status
+        <select id="newStatus">
+          <option value="active">Active</option>
+          <option value="inactive">Inactive</option>
+        </select>
+      </label>
+
+    </div>
+
+    <button
+      class="btn primary full"
+      id="saveUserBtn"
+      value="default"
+      type="submit"
+    >
+      Save person
+    </button>
+
+  </form>
+
+</dialog>
+
+
+<script src="/app.js"></script>
+
+</body>
+</html>
