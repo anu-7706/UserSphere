@@ -1,14 +1,14 @@
 :root {
-  --ink: #24213b;
-  --muted: #85829b;
-  --purple: #7164d8;
-  --purple-dark: #5549b8;
-  --line: #eeedf5;
+  --ink: #014911;
+  --muted: #23cca7;
+  --purple: #186e55;
+  --purple-dark: #659797;
+  --line: #d1f8fd;
   --paper: #f8f7fd;
   --white: #ffffff;
   --mint: #e8f7ef;
   --peach: #fff1e8;
-  --shadow: 0 18px 55px rgba(49, 39, 100, .07);
+  --shadow: 0 18px 55px rgba(16, 155, 74, 0.07);
 }
 
 * {
@@ -69,17 +69,17 @@ button {
   width: 42px;
   height: 42px;
   border-radius: 14px;
-  background: linear-gradient(135deg, #978cf4, #6255ca);
+  background: linear-gradient(135deg, #8cf4a3, #55ca5b);
   display: grid;
   place-items: center;
   color: white;
   font-size: 21px;
-  box-shadow: 0 7px 18px #7164d83b;
+  box-shadow: 0 7px 18px #64d8813b;
 }
 
 .brand small {
   display: block;
-  color: #aaa6bd;
+  color: #a6bdaa;
   font: 700 9px "DM Sans", sans-serif;
   letter-spacing: 1.5px;
   margin-top: 3px;
@@ -90,7 +90,7 @@ button {
   font-size: 10px;
   font-weight: 700;
   letter-spacing: 1.7px;
-  color: #a19db5;
+  color: #a2b59d;
 }
 
 .side-label {
@@ -109,7 +109,7 @@ button {
   text-align: left;
   padding: 13px 14px;
   border-radius: 12px;
-  color: #77738e;
+  color: #738e7b;
   font: 600 14px "DM Sans", sans-serif;
   display: flex;
   gap: 12px;
@@ -158,14 +158,14 @@ button {
 .side-note p {
   font-size: 12px;
   line-height: 1.6;
-  color: #8580a4;
+  color: #80a482;
   margin: 0;
 }
 
 .sidebar-bottom {
   font-size: 9px;
   letter-spacing: 1px;
-  color: #b2aec1;
+  color: #aec1b0;
   margin: 22px 4px 0;
 }
 
@@ -224,7 +224,7 @@ h3 {
 
 .user-badge {
   background: #efedff;
-  color: #6257bf;
+  color: #60bf57;
   padding: 9px 14px;
   border-radius: 30px;
   font-size: 12px;
@@ -263,7 +263,7 @@ h3 {
 }
 
 .welcome-content p {
-  color: #817c9c;
+  color: #7c9c7e;
   font-size: 13px;
   line-height: 1.7;
   max-width: 430px;
@@ -295,7 +295,7 @@ h3 {
   right: 30px;
   top: 0;
   font-size: 42px;
-  color: #9689ed;
+  color: #89ed8e;
   z-index: 1;
 }
 
@@ -306,9 +306,9 @@ h3 {
   right: 10px;
   bottom: 0;
   border-radius: 40px;
-  background: linear-gradient(135deg, #bcb3fa, #8072df);
+  background: linear-gradient(135deg, #b3fabc, #72df93);
   transform: rotate(-12deg);
-  box-shadow: 0 15px 35px #7568d53b;
+  box-shadow: 0 15px 35px #68d5763b;
 }
 
 .decoration-circle::after {
@@ -420,7 +420,7 @@ h3 {
 }
 
 .heading-symbol {
-  color: #9a8feb;
+  color: #a2eb8f;
   font-size: 24px;
 }
 
@@ -494,7 +494,7 @@ h3 {
 .workspace-symbol {
   margin-top: 18px;
   font-size: 35px;
-  color: #8c7de5;
+  color: #7de594;
 }
 
 .workspace-card h3 {
@@ -503,7 +503,7 @@ h3 {
 }
 
 .workspace-card p {
-  color: #85809b;
+  color: #839b80;
   font-size: 12px;
   line-height: 1.8;
   max-width: 280px;
@@ -559,13 +559,13 @@ h3 {
 
 .auth-art {
   margin-top: 58px;
-  color: #8c80e5;
+  color: #83e580;
   font-size: 30px;
 }
 
 .auth-art span {
   font-size: 12px;
-  color: #918ca9;
+  color: #8ca996;
   margin-left: 8px;
 }
 
@@ -585,7 +585,7 @@ h3 {
   border: 0;
   background: none;
   padding: 0 0 13px;
-  color: #aaa6b7;
+  color: #a6b7aa;
   font-weight: 700;
   cursor: pointer;
 }
@@ -601,7 +601,7 @@ label {
   display: block;
   font-size: 12px;
   font-weight: 700;
-  color: #68647f;
+  color: #647f64;
   margin: 15px 0;
 }
 
@@ -621,7 +621,7 @@ select {
 
 input:focus,
 select:focus {
-  border-color: #a49bf0;
+  border-color: #9bf0a2;
   box-shadow: 0 0 0 3px #f0eeff;
 }
 
@@ -661,13 +661,13 @@ input:disabled {
 
 .secondary {
   background: #eeecff;
-  color: #5c51bd;
+  color: #51bd63;
 }
 
 .ghost {
   background: white;
   border: 1px solid var(--line);
-  color: #706b89;
+  color: #6b896d;
 }
 
 .full {
@@ -681,7 +681,7 @@ input:disabled {
 
 .hint {
   font-size: 11px;
-  color: #aaa6b8;
+  color: #a6b8ac;
   text-align: center;
   margin-top: 18px;
 }
@@ -726,7 +726,7 @@ input:disabled {
   left: 14px;
   top: 50%;
   transform: translateY(-50%);
-  color: #9892b2;
+  color: #92b2a5;
   font-size: 21px;
 }
 
@@ -757,14 +757,14 @@ td {
 }
 
 th {
-  color: #a5a1b4;
+  color: #a1b4ac;
   font-size: 9px;
   letter-spacing: 1px;
   white-space: nowrap;
 }
 
 td {
-  color: #625e78;
+  color: #5e7078;
 }
 
 tbody tr:last-child td {
@@ -786,7 +786,7 @@ tbody tr:hover {
   height: 36px;
   border-radius: 12px;
   background: #efedff;
-  color: #675bc5;
+  color: #5bc587;
   display: grid;
   place-items: center;
   font-weight: 700;
@@ -888,7 +888,7 @@ tbody tr:hover {
   bottom: 22px;
   right: 22px;
   z-index: 30;
-  background: #28243e;
+  background: #243e2c;
   color: white;
   padding: 13px 18px;
   border-radius: 12px;
@@ -925,12 +925,12 @@ dialog {
   border-radius: 20px;
   padding: 28px;
   width: min(500px, calc(100% - 28px));
-  box-shadow: 0 25px 90px #25204435;
+  box-shadow: 0 25px 90px #022c1035;
   color: var(--ink);
 }
 
 dialog::backdrop {
-  background: #201b3d66;
+  background: #041d0b66;
   backdrop-filter: blur(3px);
 }
 
@@ -994,7 +994,7 @@ dialog::backdrop {
     gap: 15px;
     border-right: 0;
     border-bottom: 1px solid var(--line);
-    box-shadow: 0 5px 18px #30265a08;
+    box-shadow: 0 5px 18px #265a3a08;
   }
 
   .brand {
