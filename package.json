@@ -1,6 +1,7 @@
 {
   "name": "usersphere",
   "version": "1.0.0",
+  "type": "common.js",
   "description": "Responsive user management system with Express, MongoDB and JWT authentication",
   "main": "server.js",
   "scripts": {
